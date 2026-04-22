@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables — NEVER commitar arquivos .env com valores reais
+.env
+.env.local
+.env.*.local
+
+# Editor & OS
+.DS_Store
+.idea/
+.vscode/
+*.log
+

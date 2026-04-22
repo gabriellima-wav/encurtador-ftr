@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand */
+  --blue-base: #2c46b1;
+  --blue-dark: #2c4091;
+
+  /* Grayscale */
+  --white: #ffffff;
+  --gray-100: #f9f9fb;
+  --gray-200: #e4e6ec;
+  --gray-300: #cdced5;
+  --gray-400: #74798b;
+  --gray-500: #4d505c;
+  --gray-600: #1f2025;
+
+  /* Feedback */
+  --danger: #b12c4d;
+
+  /* Surfaces / text aliases */
+  --background: var(--gray-200);
+  --surface: var(--white);
+  --border: var(--gray-200);
+  --text-primary: var(--gray-600);
+  --text-secondary: var(--gray-500);
+  --text-muted: var(--gray-400);
+  --text-inverse: var(--white);
+  --primary: var(--blue-base);
+  --primary-hover: var(--blue-dark);
+  --error: var(--danger);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgba(31, 32, 37, 0.06);
+  --shadow-md: 0 4px 12px rgba(31, 32, 37, 0.08);
+
+  /* Typography */
+  --font-family-base: "Open Sans", ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 24px;
+  --font-size-xl: 48px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --line-height-tight: 1.2;
+  --line-height-base: 1.5;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-base);
+    color: var(--text-primary);
+    background-color: var(--background);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    margin: 0;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+@layer components {
+  .page {
+    background: var(--background);
+    color: var(--text-primary);
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .section-title {
+    font-size: var(--font-size-xl);
+    line-height: var(--line-height-tight);
+    font-weight: var(--font-weight-regular);
+    color: var(--text-primary);
+  }
+
+  .group-title {
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-tight);
+    font-weight: var(--font-weight-regular);
+    color: var(--text-secondary);
+  }
+
+  .label {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+  }
+
+  .caption {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+  }
+
+  .swatch {
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+  }
+
+  .swatch--primary {
+    background: var(--primary);
+    border-color: transparent;
+  }
+
+  .swatch--primary-dark {
+    background: var(--primary-hover);
+    border-color: transparent;
+  }
+
+  .swatch--danger {
+    background: var(--error);
+    border-color: transparent;
+  }
+}
+
+
