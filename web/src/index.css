@@ -1,32 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  /* Brand */
-  --blue-base: #2c46b1;
-  --blue-dark: #2c4091;
+  /* Brand — violet accent */
+  --violet-base: #7c3aed;
+  --violet-dark: #6d28d9;
 
-  /* Grayscale */
+  /* Grayscale (dark palette) */
   --white: #ffffff;
   --gray-100: #f9f9fb;
-  --gray-200: #e4e6ec;
-  --gray-300: #cdced5;
-  --gray-400: #74798b;
-  --gray-500: #4d505c;
-  --gray-600: #1f2025;
+  --gray-200: #27272a;
+  --gray-300: #3f3f46;
+  --gray-400: #71717a;
+  --gray-500: #a1a1aa;
+  --gray-600: #e4e4e7;
 
   /* Feedback */
-  --danger: #b12c4d;
+  --danger: #ef4444;
 
-  /* Surfaces / text aliases */
-  --background: var(--gray-200);
-  --surface: var(--white);
-  --border: var(--gray-200);
+  /* Surfaces / text aliases — bg-gray-950 dark theme */
+  --background: #030712;
+  --surface: #0f172a;
+  --border: #1e293b;
   --text-primary: var(--gray-600);
   --text-secondary: var(--gray-500);
   --text-muted: var(--gray-400);
   --text-inverse: var(--white);
-  --primary: var(--blue-base);
-  --primary-hover: var(--blue-dark);
+  --primary: var(--violet-base);
+  --primary-hover: var(--violet-dark);
   --error: var(--danger);
 
   /* Radius */
@@ -46,8 +46,8 @@
   --space-12: 48px;
 
   /* Shadow */
-  --shadow-sm: 0 1px 2px rgba(31, 32, 37, 0.06);
-  --shadow-md: 0 4px 12px rgba(31, 32, 37, 0.08);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
 
   /* Typography */
   --font-family-base: "Open Sans", ui-sans-serif, system-ui, -apple-system,
