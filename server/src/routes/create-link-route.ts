@@ -1,4 +1,5 @@
 import type { FastifyInstance } from 'fastify'
+import { ZodError } from 'zod'
 import { createLink } from '../functions/create-link.js'
 
 export async function createLinkRoute(app: FastifyInstance) {
@@ -12,16 +13,17 @@ export async function createLinkRoute(app: FastifyInstance) {
       const link = await createLink({ originalUrl, shortUrl })
       return reply.status(201).send(link)
     } catch (err: unknown) {
+      if (err instanceof ZodError) {
+        const message = err.issues[0]?.message ?? 'Dados inválidos.'
+        return reply.status(400).send({ message })
+      }
+
       const message = err instanceof Error ? err.message : 'Erro interno.'
 
       if (message.includes('unique') || message.includes('duplicate')) {
         return reply
           .status(409)
           .send({ message: 'URL encurtada já está em uso.' })
-      }
-
-      if (message.includes('inválida') || message.includes('must contain')) {
-        return reply.status(400).send({ message })
       }
 
       throw err

@@ -89,9 +89,8 @@ export function HomePage() {
     <main className="min-h-screen px-4 py-10 bg-(--background) text-(--text-primary)">
       <div className="max-w-245 mx-auto flex flex-col gap-8">
         {/* Header */}
-        <div className="flex items-center gap-2">
-          <Link size={28} weight="fill" className="text-(--primary)" />
-          <h1 className="text-2xl font-bold text-(--text-primary)">Encurtador Ftr</h1>
+        <div>
+          <img src="/Logo@2x.png" alt="Brev.ly" className="h-8 w-auto" />
         </div>
 
         {/* Main grid: Form and List side by side on desktop */}
