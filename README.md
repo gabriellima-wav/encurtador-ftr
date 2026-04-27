@@ -101,7 +101,7 @@ VITE_BACKEND_URL=http://localhost:3333
 | `DELETE` | `/links/:id` | Remove um link pelo UUID |
 | `GET` | `/links/:shortUrl` | Retorna a URL original pelo slug |
 | `PATCH` | `/links/:id/access` | Incrementa o contador de acessos |
-| `POST` | `/links/export` | Gera CSV e retorna URL pública no R2 |
+| `GET` | `/links/export` | Gera CSV e retorna URL pública no R2 |
 
 ---
 
