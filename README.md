@@ -25,7 +25,7 @@ Encurtador de URLs full-stack com painel de gerenciamento, contagem de acessos e
 |---|---|---|
 | [Node.js](https://nodejs.org) | 20 | |
 | [pnpm](https://pnpm.io) | 9 | `npm i -g pnpm` |
-| [Docker](https://www.docker.com) | qualquer | Necessário para PostgreSQL local |
+| [Docker](https://www.docker.com) | qualquer | Necessário para subir o PostgreSQL via `docker compose up -d`. Sem Docker, use um PostgreSQL local (veja abaixo) |
 | Conta Cloudflare R2 | — | Necessária apenas para exportar CSV |
 
 ---
@@ -67,8 +67,11 @@ Copie `server/.env.example` e preencha os campos em branco:
 
 ```env
 PORT=3333
-# Use a URL abaixo se estiver usando o docker-compose incluído no projeto:
+# Com Docker (docker-compose incluído no projeto — porta 5434):
 DATABASE_URL=postgresql://root:root@localhost:5434/encurtador
+
+# Sem Docker (PostgreSQL instalado localmente — porta padrão 5432):
+# DATABASE_URL=postgresql://<usuario>:<senha>@localhost:5432/<nome-do-banco>
 
 # Credenciais do Cloudflare R2 (necessárias para exportar CSV)
 # Gere em: Cloudflare Dashboard → R2 → Manage R2 API tokens
